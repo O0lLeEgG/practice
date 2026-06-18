@@ -1,0 +1,445 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Helvetica Neue', Arial, sans-serif;
+    background-color: #ffffff;
+    color: #1a1a1a;
+    display: flex;
+    justify-content: center;
+}
+
+.page-wrapper {
+    width: 1440px;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+/* ШАПКА */
+.main-header {
+    padding: 30px 40px 10px 40px;
+    background-color: #5F93C0; 
+}
+
+.nav-container {
+    background-color: white;
+    padding: 18px 40px;
+    border-radius: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 22px;
+    letter-spacing: -0.5px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #1a1a1a;
+    margin-left: 25px;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+.btn-dark {
+    background-color: #1b2a4a;
+    color: white !important;
+    padding: 12px 24px;
+    border-radius: 25px;
+}
+
+/* HERO СЕКЦІЯ */
+.hero-section {
+    background-color: #5F93C0; 
+    color: white;
+    text-align: center;
+    padding: 40px 0 60px 0;
+}
+
+.hero-section h1 {
+    font-size: 46px;
+    max-width: 700px;
+    margin: 0 auto 20px auto;
+    font-weight: 500;
+}
+
+.hero-desc {
+    font-size: 16px;
+    max-width: 550px;
+    margin: 0 auto 30px auto;
+    line-height: 1.5;
+    opacity: 0.9;
+}
+
+.btn-white {
+    display: inline-block;
+    background-color: white;
+    color: #5F93C0;
+    text-decoration: none;
+    padding: 16px 35px;
+    border-radius: 30px;
+    font-weight: bold;
+    font-size: 16px;
+    margin-bottom: 12px;
+}
+
+.subtext {
+    display: block;
+    font-size: 13px;
+    opacity: 0.8;
+    margin-bottom: 50px;
+}
+
+.hero-cards {
+    display: flex;
+    gap: 20px;
+    padding-left: 40px;
+    margin-bottom: 30px;
+}
+
+.hero-card {
+    min-width: 320px;
+    height: 180px;
+    border-radius: 16px;
+    overflow: hidden;
+}
+
+.hero-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.watch-film {
+    text-align: left;
+    padding-left: 40px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+/* СЕКЦІЯ З КОНТЕНТНИМИ БЛОКАМИ */
+.features-section {
+    padding: 80px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.card-wide {
+    background-color: #f5f5f5;
+    border-radius: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+}
+
+.card-text {
+    max-width: 500px;
+}
+
+.card-text h2, .card-vertical h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+.card-text p, .card-vertical p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #555;
+}
+
+.card-img {
+    width: 450px;
+    height: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.card-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cards-row {
+    display: flex;
+    gap: 30px;
+}
+
+.card-vertical {
+    flex: 1;
+    background-color: #f5f5f5;
+    border-radius: 24px;
+    padding: 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.inner-graphic {
+    margin-top: 40px;
+    width: 100%;
+    border-radius: 12px;
+    display: block;
+}
+
+/* ЦЕНТРОВАНА СЕКЦІЯ */
+.centered-info-section {
+    text-align: center;
+    padding: 80px 40px;
+}
+
+.centered-info-section h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.section-subtitle {
+    max-width: 700px;
+    margin: 0 auto 50px auto;
+    color: #555;
+    line-height: 1.6;
+}
+
+.big-preview-img {
+    max-width: 900px;
+    margin: 0 auto;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.big-preview-img img {
+    width: 100%;
+    display: block;
+}
+
+/* СЕКЦІЯ ЗАГОЛОВОК + КАРТКИ */
+.adapts-section {
+    padding: 80px 40px;
+}
+
+.adapts-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    margin-bottom: 30px;
+}
+
+.adapts-header h2 {
+    font-size: 36px;
+    max-width: 500px;
+}
+
+.adapts-header p {
+    max-width: 400px;
+    color: #555;
+}
+
+.slider-counter {
+    text-align: right;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.adapts-cards {
+    display: flex;
+    gap: 20px;
+}
+
+.adapt-card {
+    flex: 1;
+}
+
+.adapt-card img {
+    width: 100%;
+    height: 200px;
+    border-radius: 16px;
+    margin-bottom: 15px;
+    object-fit: cover;
+    display: block;
+}
+
+.adapt-card p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.more-than-tool {
+    padding: 80px 40px;
+}
+
+.more-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 60px;
+}
+
+.more-header h2 {
+    font-size: 40px;
+    max-width: 400px;
+}
+
+.more-header p {
+    max-width: 400px;
+    color: #555;
+    padding-top: 10px;
+}
+
+.benefits-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 40px;
+    row-gap: 60px;
+}
+
+.grid-item h3 {
+    font-size: 16px;
+    color: #888;
+    margin-bottom: 15px;
+}
+
+.grid-item h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    font-weight: 500;
+}
+
+.grid-item p {
+    font-size: 14px;
+    color: #666;
+    line-height: 1.5;
+}
+
+/* ІНТЕГРАЦІЇ */
+.integrations-section {
+    background-color: #E0EBF4; 
+    margin: 40px;
+    border-radius: 24px;
+    padding: 60px;
+    text-align: center;
+}
+
+.integrations-section p {
+    margin-bottom: 40px;
+    font-size: 16px;
+}
+
+.logos-row {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 30px;
+    padding: 20px 0;
+}
+
+.brand-logo img {
+    height: 130px;
+    width: auto;
+    object-fit: contain;
+}
+
+.dark-banner {
+    background-color: #1b2a4a;
+    margin: 40px;
+    border-radius: 24px;
+    display: flex;
+    overflow: hidden;
+}
+
+.banner-content {
+    padding: 80px;
+    color: white;
+    flex: 1;
+}
+
+.banner-content h2 {
+    font-size: 42px;
+    margin-bottom: 30px;
+    line-height: 1.2;
+}
+
+.banner-content p {
+    font-size: 16px;
+    line-height: 1.6;
+    opacity: 0.9;
+    margin-bottom: 40px;
+}
+
+.banner-links a {
+    display: block;
+    color: white;
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+.banner-img {
+    flex: 1;
+}
+
+.banner-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.main-footer {
+    padding: 80px 40px;
+    border-top: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+}
+
+.lang-selector {
+    border: 1px solid #ccc;
+    padding: 8px 16px;
+    border-radius: 6px;
+    display: inline-block;
+    margin-bottom: 40px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.footer-logo {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.footer-logo span {
+    font-size: 10px;
+    color: #777;
+    letter-spacing: 1px;
+}
+
+.footer-links-grid {
+    display: flex;
+    gap: 60px;
+}
+
+.footer-col h3 {
+    font-size: 14px;
+    color: #1a1a1a;
+    margin-bottom: 20px;
+}
+
+.footer-col a {
+    display: block;
+    text-decoration: none;
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.footer-col a:hover {
+    color: #000;
+}
